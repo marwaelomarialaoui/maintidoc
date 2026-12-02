@@ -1,0 +1,21 @@
+question_id,type_question,utilisateur,avec_photo,elements_attendus,texte_top1,texte_rang,texte_dans_top5,texte_fuites,texte_images_top1,texte_images_rang,texte_images_dans_top5,texte_images_fuites
+Q01,photo,tech_couture,True,13_tableau_voyants p.1;15_notice_panneau p.1;17_photo_panneau p.1;photo_panneau_coudre p.1,13_tableau_voyants p.1,1,1,0,13_tableau_voyants p.1,1,1,0
+Q02,photo,tech_couture,True,13_tableau_voyants p.1;15_notice_panneau p.1;17_photo_panneau p.1;photo_panneau_coudre p.1,17_photo_panneau p.1,1,1,0,15_notice_panneau p.1,1,1,0
+Q03,photo,tech_tissage,True,33_tableau_voyants p.1;35_notice_panneau p.1;37_photo_panneau p.1;photo_panneau_metier p.1,37_photo_panneau p.1,1,1,0,photo_panneau_metier p.1,1,1,0
+Q04,photo,tech_tissage,True,33_tableau_voyants p.1;35_notice_panneau p.1;37_photo_panneau p.1;photo_panneau_metier p.1,photo_panneau_metier p.1,1,1,0,photo_panneau_metier p.1,1,1,0
+Q05,photo,tech_tissage,True,36_schema_metier p.1;schema_metier p.1,schema_metier p.1,1,1,0,36_schema_metier p.1,1,1,0
+Q06,photo,responsable,True,13_tableau_voyants p.1;15_notice_panneau p.1;17_photo_panneau p.1;photo_panneau_coudre p.1,13_tableau_voyants p.1,1,1,0,13_tableau_voyants p.1,1,1,0
+Q07,texte,tech_couture,False,04_fil_casse p.1,04_fil_casse p.1,1,1,0,04_fil_casse p.1,1,1,0
+Q08,texte,tech_couture,False,07_tension_fil p.1,07_tension_fil p.1,1,1,0,07_tension_fil p.1,1,1,0
+Q09,texte,tech_couture,False,10_procedure_nettoyage p.1,01_manuel_general p.1,,0,0,01_manuel_general p.1,,0,0
+Q10,texte,tech_tissage,False,22_fil_chaine_casse p.1,38_historique_interventions p.1,2,1,0,38_historique_interventions p.1,3,1,0
+Q11,texte,tech_tissage,False,28_defaut_tension p.1,28_defaut_tension p.1,1,1,0,28_defaut_tension p.1,1,1,0
+Q12,ambigu,responsable,False,07_tension_fil p.1;28_defaut_tension p.1,07_tension_fil p.1,1,1,0,07_tension_fil p.1,1,1,0
+Q13,tableau,tech_couture,False,14_tableau_codes_erreur p.1,14_tableau_codes_erreur p.1,1,1,0,photo_panneau_coudre p.1,2,1,0
+Q14,tableau,tech_couture,False,18_historique_interventions p.1,18_historique_interventions p.1,1,1,0,13_tableau_voyants p.1,3,1,0
+Q15,ocr,tech_couture,False,12_fiche_securite p.1,12_fiche_securite p.1,1,1,0,12_fiche_securite p.1,1,1,0
+Q16,ocr,tech_tissage,False,32_fiche_securite p.1,32_fiche_securite p.1,1,1,0,32_fiche_securite p.1,1,1,0
+Q17,contradictoire,tech_couture,False,19_procedure_contradictoire_v1 p.1;20_procedure_contradictoire_v2 p.1,19_procedure_contradictoire_v1 p.1,1,1,0,13_tableau_voyants p.1,5,1,0
+Q18,ambigu,responsable,False,13_tableau_voyants p.1;33_tableau_voyants p.1,17_photo_panneau p.1,2,1,0,photo_panneau_metier p.1,3,1,0
+Q19,acces,tech_couture,False,aucun (accès refusé),04_fil_casse p.1,,,0,04_fil_casse p.1,,,0
+Q20,acces,tech_tissage,False,aucun (accès refusé),12_fiche_securite p.1,,,0,12_fiche_securite p.1,,,0

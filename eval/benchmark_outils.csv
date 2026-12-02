@@ -1,0 +1,5 @@
+composant,option,qualite,temps,memoire,licence,decision
+Encodeur texte-image,A : clip-ViT-B-32 + clip-ViT-B-32-multilingual-v1 (sentence-transformers),"Recall@1 58%, Recall@3 75%, MRR 0.69 (12 requêtes)","415 s (chargement 411 s, images 3 s)",1914 Mo (pic),Apache 2.0 (fiche Hugging Face du modèle multilingue),Écarté
+Encodeur texte-image,B : xlm-roberta-base-ViT-B-32 / laion5b_s13b_b90k (open_clip),"Recall@1 83%, Recall@3 92%, MRR 0.88 (12 requêtes)","563 s (chargement 558 s, images 3 s)",3868 Mo (pic),MIT (fiche Hugging Face laion),Retenu
+OCR,"Tesseract (pytesseract, fra)",CER 1.6 % / WER 7.7 %,5 s pour 4 pages (dont chargement 0 s),126 Mo (pic),Apache 2.0,Retenu
+OCR,EasyOCR 1.7.2 (fr),CER 3.8 % / WER 12.2 %,151 s pour 4 pages (dont chargement 9 s),3850 Mo (pic),Apache 2.0,Écarté

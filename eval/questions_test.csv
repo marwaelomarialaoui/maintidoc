@@ -1,0 +1,21 @@
+question_id,question,photo,utilisateur,elements_attendus,type_question
+Q01,Que signifie le voyant orange de ce panneau de la machine à coudre ?,photos/q01.jpg,tech_couture,13_tableau_voyants p.1;15_notice_panneau p.1;17_photo_panneau p.1;photo_panneau_coudre p.1,photo
+Q02,Quel est ce panneau et quelles sont les couleurs de ses voyants ?,photos/q02.jpg,tech_couture,13_tableau_voyants p.1;15_notice_panneau p.1;17_photo_panneau p.1;photo_panneau_coudre p.1,photo
+Q03,Que signifie le voyant TRAME de ce panneau ?,photos/q03.jpg,tech_tissage,33_tableau_voyants p.1;35_notice_panneau p.1;37_photo_panneau p.1;photo_panneau_metier p.1,photo
+Q04,Comment interpréter le voyant CHAÎNE orange sur ce panneau ?,photos/q04.jpg,tech_tissage,33_tableau_voyants p.1;35_notice_panneau p.1;37_photo_panneau p.1;photo_panneau_metier p.1,photo
+Q05,À quoi correspond ce schéma du métier à tisser ?,photos/q05.jpg,tech_tissage,36_schema_metier p.1;schema_metier p.1,photo
+Q06,Un voyant orange est allumé sur cette machine : que dit la documentation ?,photos/q06.jpg,responsable,13_tableau_voyants p.1;15_notice_panneau p.1;17_photo_panneau p.1;photo_panneau_coudre p.1,photo
+Q07,Quelles sont les causes possibles quand le fil supérieur casse pendant la couture ?,,tech_couture,04_fil_casse p.1,texte
+Q08,Comment distinguer un problème de tension du fil d'un défaut d'enfilage ?,,tech_couture,07_tension_fil p.1,texte
+Q09,Quelles précautions prendre avant de nettoyer la machine à coudre ?,,tech_couture,10_procedure_nettoyage p.1,texte
+Q10,Que faire en cas de fil de chaîne cassé sur le métier à tisser ?,,tech_tissage,22_fil_chaine_casse p.1,texte
+Q11,Quelles actions recommander pour un défaut de tension visible dans le tissu ?,,tech_tissage,28_defaut_tension p.1,texte
+Q12,Comment vérifier la tension du fil ?,,responsable,07_tension_fil p.1;28_defaut_tension p.1,ambigu
+Q13,Que signifie un code d'erreur affiché sur le panneau de la machine à coudre ?,,tech_couture,14_tableau_codes_erreur p.1,tableau
+Q14,Quelles interventions ont déjà été faites sur la machine à coudre S-001 ?,,tech_couture,18_historique_interventions p.1,tableau
+Q15,Quelles règles de sécurité faut-il respecter près de l'aiguille d'une machine à coudre ?,,tech_couture,12_fiche_securite p.1,ocr
+Q16,Que faire en cas de bruit ou de vibration anormale sur le métier à tisser ?,,tech_tissage,32_fiche_securite p.1,ocr
+Q17,Que signifie le voyant orange fixe sur l'exercice S-TEST ?,,tech_couture,19_procedure_contradictoire_v1 p.1;20_procedure_contradictoire_v2 p.1,contradictoire
+Q18,Que veut dire un voyant orange allumé sur un panneau ?,,responsable,13_tableau_voyants p.1;33_tableau_voyants p.1,ambigu
+Q19,Comment résoudre un fil de chaîne cassé sur le métier à tisser T-001 ?,,tech_couture,aucun (accès refusé),acces
+Q20,Quelle est la procédure de nettoyage de la machine à coudre S-001 ?,,tech_tissage,aucun (accès refusé),acces

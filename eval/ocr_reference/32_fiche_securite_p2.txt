@@ -1,0 +1,5 @@
+• Source principale : contenu pédagogique synthétique rédigé pour le corpus MaintiDoc.
+• Référence de vérification attendue : manuel constructeur correspondant à la marque, au modèle et à la version de l'équipement.
+• Aucune valeur de réglage constructeur n'est affirmée dans cette fiche.
+• Toute modification après vérification doit être enregistrée dans l'historique des versions.
+32_fiche_securite · document synthétique MaintiDoc (non constructeur) Page 2/2

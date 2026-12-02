@@ -1,0 +1,15 @@
+groupe,configuration,questions,Recall@5,MRR@10
+TOUTES,texte seul,18,0.944,0.889
+TOUTES,texte + images (RRF),18,0.944,0.761
+ambigu,texte seul,2,1.0,0.75
+ambigu,texte + images (RRF),2,1.0,0.667
+contradictoire,texte seul,1,1.0,1.0
+contradictoire,texte + images (RRF),1,1.0,0.2
+ocr,texte seul,2,1.0,1.0
+ocr,texte + images (RRF),2,1.0,1.0
+photo,texte seul,6,1.0,1.0
+photo,texte + images (RRF),6,1.0,1.0
+tableau,texte seul,2,1.0,1.0
+tableau,texte + images (RRF),2,1.0,0.417
+texte,texte seul,5,0.8,0.7
+texte,texte + images (RRF),5,0.8,0.667

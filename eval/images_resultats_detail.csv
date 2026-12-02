@@ -1,0 +1,25 @@
+encodeur,requete,rang_premier_bon,top3
+A,"panneau de commande de machine à coudre avec trois voyants orange, rouge et vert",1,15_notice_panneau_p1_fig1 | 13_tableau_voyants_p1_fig1 | 17_photo_panneau_p1_fig1
+A,"afficheur MACHINE S-TEST avec les voyants ALERTE, ARRÊT et MARCHE",1,17_photo_panneau_p1_fig1 | photo_panneau_coudre_p1_img1 | 13_tableau_voyants_p1_fig1
+A,"panneau du métier à tisser avec les voyants CHAÎNE, ARRÊT et TRAME",5,32_fiche_securite_p2_page | 32_fiche_securite_p1_page | 12_fiche_securite_p2_page
+A,photo du panneau de commande du métier à tisser TISSAGE T-TEST,1,33_tableau_voyants_p1_fig1 | photo_panneau_metier_p1_img1 | 37_photo_panneau_p1_fig1
+A,schéma du métier à tisser avec les fils de chaîne et de trame,1,schema_metier_p1_img1 | 36_schema_metier_p1_fig1 | 32_fiche_securite_p2_page
+A,illustration de la zone de formation du tissu avec ensouple et fils verticaux,1,schema_metier_p1_img1 | 36_schema_metier_p1_fig1 | 32_fiche_securite_p2_page
+A,voyant orange allumé sur un panneau de commande,5,32_fiche_securite_p2_page | 12_fiche_securite_p2_page | 32_fiche_securite_p1_page
+A,voyant rouge d'arrêt sur le panneau,3,32_fiche_securite_p2_page | 12_fiche_securite_p2_page | 15_notice_panneau_p1_fig1
+A,page scannée d'une fiche de sécurité avec un tableau en haut,3,12_fiche_securite_p2_page | 32_fiche_securite_p2_page | 12_fiche_securite_p1_page
+A,"document de sécurité scanné, texte en petits paragraphes",1,12_fiche_securite_p1_page | 32_fiche_securite_p1_page | 12_fiche_securite_p2_page
+A,écran d'affichage avec trois voyants colorés en dessous,4,schema_metier_p1_img1 | 36_schema_metier_p1_fig1 | 12_fiche_securite_p2_page
+A,schéma conceptuel d'une machine textile,1,schema_metier_p1_img1 | 36_schema_metier_p1_fig1 | 15_notice_panneau_p1_fig1
+B,"panneau de commande de machine à coudre avec trois voyants orange, rouge et vert",1,15_notice_panneau_p1_fig1 | 13_tableau_voyants_p1_fig1 | 17_photo_panneau_p1_fig1
+B,"afficheur MACHINE S-TEST avec les voyants ALERTE, ARRÊT et MARCHE",1,15_notice_panneau_p1_fig1 | 13_tableau_voyants_p1_fig1 | 17_photo_panneau_p1_fig1
+B,"panneau du métier à tisser avec les voyants CHAÎNE, ARRÊT et TRAME",1,33_tableau_voyants_p1_fig1 | photo_panneau_metier_p1_img1 | 37_photo_panneau_p1_fig1
+B,photo du panneau de commande du métier à tisser TISSAGE T-TEST,1,33_tableau_voyants_p1_fig1 | photo_panneau_metier_p1_img1 | 37_photo_panneau_p1_fig1
+B,schéma du métier à tisser avec les fils de chaîne et de trame,1,schema_metier_p1_img1 | 36_schema_metier_p1_fig1 | 33_tableau_voyants_p1_fig1
+B,illustration de la zone de formation du tissu avec ensouple et fils verticaux,1,schema_metier_p1_img1 | 36_schema_metier_p1_fig1 | 33_tableau_voyants_p1_fig1
+B,voyant orange allumé sur un panneau de commande,3,schema_metier_p1_img1 | 36_schema_metier_p1_fig1 | 15_notice_panneau_p1_fig1
+B,voyant rouge d'arrêt sur le panneau,1,15_notice_panneau_p1_fig1 | 13_tableau_voyants_p1_fig1 | 17_photo_panneau_p1_fig1
+B,page scannée d'une fiche de sécurité avec un tableau en haut,1,32_fiche_securite_p1_page | 12_fiche_securite_p1_page | 12_fiche_securite_p2_page
+B,"document de sécurité scanné, texte en petits paragraphes",1,32_fiche_securite_p1_page | 12_fiche_securite_p2_page | 12_fiche_securite_p1_page
+B,écran d'affichage avec trois voyants colorés en dessous,1,33_tableau_voyants_p1_fig1 | photo_panneau_metier_p1_img1 | 37_photo_panneau_p1_fig1
+B,schéma conceptuel d'une machine textile,5,15_notice_panneau_p1_fig1 | 13_tableau_voyants_p1_fig1 | 17_photo_panneau_p1_fig1

@@ -1,0 +1,9 @@
+moteur,page,secondes,cer,wer,caracteres_lus
+tesseract,12_fiche_securite_p1,1.41,0.0196,0.0619,2093
+tesseract,12_fiche_securite_p2,0.72,0.0098,0.0805,613
+tesseract,32_fiche_securite_p1,1.38,0.0183,0.0554,2191
+tesseract,32_fiche_securite_p2,1.13,0.0174,0.1094,457
+easyocr,12_fiche_securite_p1,45.58,0.0325,0.0962,2069
+easyocr,12_fiche_securite_p2,27.44,0.031,0.1379,600
+easyocr,32_fiche_securite_p1,39.6,0.0493,0.0977,2165
+easyocr,32_fiche_securite_p2,28.64,0.039,0.1562,447

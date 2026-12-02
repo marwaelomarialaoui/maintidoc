@@ -1,0 +1,23 @@
+intervention_id,date,equipement_id,famille,symptome,action,statut,document_lie
+INT-C-001,2026-10-05,S-001,machines_coudre,Points sautés,"Aiguille remplacée, essai conforme",Clos,02_points_sautes
+INT-C-002,2026-10-08,S-002,machines_coudre,Couture froncée,"Tension et pression du pied ajustées, essai sur chute",Clos,03_couture_froncee
+INT-C-003,2026-10-12,S-001,machines_coudre,Fil supérieur cassé,"Réenfilage, contrôle du guide-fil",Clos,04_fil_casse
+INT-C-004,2026-10-16,S-001,machines_coudre,Fil de canette qui remonte,Boîtier à canette nettoyé,Clos,05_fil_canette_remonte
+INT-C-005,2026-10-20,S-002,machines_coudre,Tissu pincé,"Plaque à aiguille nettoyée, tissu mieux guidé",Clos,06_tissu_pince
+INT-C-006,2026-10-23,S-001,machines_coudre,Aiguille tordue,Aiguille remplacée,Clos,08_problemes_aiguille
+INT-C-007,2026-10-27,S-002,machines_coudre,Voyant orange fixe,"Notice consultée, aucune panne confirmée",Clos,13_tableau_voyants
+INT-C-008,2026-11-02,S-001,machines_coudre,Entretien préventif mensuel,Nettoyage et graissage selon la procédure,Clos,09_entretien_preventif
+INT-C-009,2026-11-04,S-001,machines_coudre,Points sautés (récurrent),"Aiguille neuve sans effet, contrôle du calage demandé",Ouvert (ticket en attente),02_points_sautes
+INT-C-010,2026-11-05,S-001,machines_coudre,Fil supérieur cassé,"Réenfilage, surveillance demandée",Ouvert (ticket en attente),04_fil_casse
+INT-C-011,2026-11-05,S-TEST,machines_coudre,Voyant orange fixe,"Deux procédures en conflit (v1 et v2), arbitrage demandé au responsable",Ouvert,19_procedure_contradictoire_v1 ; 20_procedure_contradictoire_v2
+INT-T-001,2026-10-03,T-001,metiers_tisser,Fil de chaîne cassé,"Fil rattaché, contrôle qualité demandé",Clos,22_fil_chaine_casse
+INT-T-002,2026-10-07,T-002,metiers_tisser,Tache sur tissu,"Excès de lubrifiant essuyé, lot isolé",Clos,26_tache_tissu
+INT-T-003,2026-10-10,T-001,metiers_tisser,Fil de trame cassé,Alimentation de fil contrôlée,Clos,23_fil_trame_casse
+INT-T-004,2026-10-14,T-002,metiers_tisser,Nœud dans le tissu,Lisses nettoyées,Clos,24_noeud_tissu
+INT-T-005,2026-10-18,T-001,metiers_tisser,Trou dans le tissu,"Peigne contrôlé, tissu isolé",Clos,25_trou_tissu
+INT-T-006,2026-10-22,T-002,metiers_tisser,Coupure dans le tissu,Lame de coupe contrôlée,Clos,27_coupure_tissu
+INT-T-007,2026-10-26,T-001,metiers_tisser,Tension de chaîne irrégulière,Réglage contrôlé,Clos,28_defaut_tension
+INT-T-008,2026-10-30,T-002,metiers_tisser,Entretien périodique,Nettoyage selon la procédure,Clos,31_procedure_entretien
+INT-T-009,2026-11-03,T-001,metiers_tisser,Fil de chaîne cassé (récurrent),"Rattachement refait, contrôle du peigne demandé",Ouvert (ticket en attente),22_fil_chaine_casse
+INT-T-010,2026-11-05,T-001,metiers_tisser,Alerte arrêt trame,Contrôle de l'alimentation de fil,Ouvert (ticket en attente),23_fil_trame_casse
+INT-T-011,2026-11-05,T-TEST,metiers_tisser,Voyant orange,"Panneau ambigu avec la famille couture, précision demandée",Ouvert,33_tableau_voyants

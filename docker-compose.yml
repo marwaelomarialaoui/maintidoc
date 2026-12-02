@@ -1,0 +1,47 @@
+# Qdrant (index texte et images), PostgreSQL (métadonnées), MinIO (originaux : pages et figures)
+# Commande : docker compose up -d
+#   Qdrant     http://localhost:6333/dashboard
+#   MinIO      http://localhost:9001   (identifiants dans .env)
+#   PostgreSQL localhost:5432
+# Les mots de passe viennent du fichier .env (voir .env.example) : aucun secret dans ce fichier.
+services:
+  qdrant:
+    image: qdrant/qdrant:v1.20.2
+    container_name: maintidoc-qdrant
+    ports:
+      - "6333:6333"   # API REST
+      - "6334:6334"   # gRPC
+    volumes:
+      - ./qdrant_storage:/qdrant/storage
+    restart: unless-stopped
+
+  postgres:
+    image: postgres:16-alpine
+    container_name: maintidoc-postgres
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-maintidoc}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Renseignez POSTGRES_PASSWORD dans .env}
+      POSTGRES_DB: ${POSTGRES_DB:-maintidoc}
+    ports:
+      - "5432:5432"
+    volumes:
+      - ./postgres_storage:/var/lib/postgresql/data
+    restart: unless-stopped
+
+  minio:
+    image: cgr.dev/chainguard/minio:latest   # MinIO : les images officielles ont été retirées de Docker Hub et Quay
+    container_name: maintidoc-minio
+    user: "0:0"   # droits d'écriture sur le volume
+    command: server /data --console-address ":9001"
+    environment:
+      MINIO_ROOT_USER: ${MINIO_ROOT_USER:?Renseignez MINIO_ROOT_USER dans .env}
+      MINIO_ROOT_PASSWORD: ${MINIO_ROOT_PASSWORD:?Renseignez MINIO_ROOT_PASSWORD dans .env}
+    ports:
+      - "9000:9000"   # API S3
+      - "9001:9001"   # console web
+    volumes:
+      - minio_data:/data
+    restart: unless-stopped
+
+volumes:
+  minio_data:

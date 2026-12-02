@@ -1,0 +1,11 @@
+# Utilisateurs fictifs (aucune donnée réelle, aucun mot de passe). Les groupes viennent de corpus/inventaire.csv.
+utilisateurs:
+  tech_couture:
+    nom: "Technicienne couture (fictive)"
+    groupes: [techniciens_couture]
+  tech_tissage:
+    nom: "Technicien tissage (fictif)"
+    groupes: [techniciens_tissage]
+  responsable:
+    nom: "Responsable de maintenance (fictif)"
+    groupes: [responsables]

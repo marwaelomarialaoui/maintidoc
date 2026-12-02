@@ -1,0 +1,7 @@
+source_id,titre,auteur_ou_organisation,type,date_publication,url,themes,consulte_le,verifie_par
+S1,Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks,Lewis et al.,article (primaire),2020-05-22,https://arxiv.org/abs/2005.11401,principe RAG,2026-12-02,Marwa Elomari Alaoui / Amira Zahr
+S2,"M3-Embedding: Multi-Linguality, Multi-Functionality, Multi-Granularity Text Embeddings Through Self-Knowledge Distillation","Chen, Xiao, Zhang, Luo, Lian, Liu (BAAI)",article (primaire),2024-02-05,https://arxiv.org/abs/2402.03216,embeddings multilingues,2026-12-02,Marwa Elomari Alaoui / Amira Zahr
+S3,ColPali: Efficient Document Retrieval with Vision Language Models,Faysse et al.,article (primaire),2024-06-27,https://arxiv.org/abs/2407.01449,RAG multimodal documents,2026-12-02,Marwa Elomari Alaoui / Amira Zahr
+S4,Retrieval-Augmented Generation for Large Language Models: A Survey,Gao et al.,article (synthèse),2023-12-18,https://arxiv.org/abs/2312.10997,état de l'art RAG,2026-12-02,Marwa Elomari Alaoui / Amira Zahr
+S5,Reciprocal Rank Fusion outperforms Condorcet and individual Rank Learning Methods,Cormack; Clarke; Buettcher,article fondateur (SIGIR),2009,https://cormack.uwaterloo.ca/cormacksigir09-rrf.pdf (DOI : https://doi.org/10.1145/1571941.1572114),fusion de classements,2026-12-02,Marwa Elomari Alaoui / Amira Zahr
+S6,Documentation Qdrant : filtrage et payload,Qdrant,documentation officielle,non datée (consultée le 2026-12-02),https://qdrant.tech/documentation/search/filtering/,contrôle d'accès / filtrage,2026-12-02,Marwa Elomari Alaoui / Amira Zahr
